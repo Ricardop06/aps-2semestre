@@ -1,0 +1,39 @@
+{
+    "users": [
+        {
+            "username": "admin",
+            "tipo": "admin",
+            "password_hash": "a7ba4eb909823180c4b11b32153a66abe6ce5da7250c5caa38623e955ee27271",
+            "email": "admin@email.com",
+            "nome": "admin"
+        },
+        {
+            "username": "guilherme",
+            "tipo": "user",
+            "password_hash": "a7ba4eb909823180c4b11b32153a66abe6ce5da7250c5caa38623e955ee27271",
+            "email": "guilherme@email.com",
+            "nome": "guilherme"
+        },
+        {
+            "username": "andre",
+            "tipo": "user",
+            "password_hash": "a7ba4eb909823180c4b11b32153a66abe6ce5da7250c5caa38623e955ee27271",
+            "email": "andre@email.com",
+            "nome": "andre"
+        },
+        {
+            "username": "yago",
+            "tipo": "user",
+            "password_hash": "a7ba4eb909823180c4b11b32153a66abe6ce5da7250c5caa38623e955ee27271",
+            "email": "yago@email.com",
+            "nome": "yago"
+        },
+        {
+            "username": "ricardo",
+            "tipo": "user",
+            "password_hash": "a7ba4eb909823180c4b11b32153a66abe6ce5da7250c5caa38623e955ee27271",
+            "email": "ricardo@email.com",
+            "nome": "ricardo"
+        }
+    ]
+}
